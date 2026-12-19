@@ -1,0 +1,27 @@
+.customer-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.customer-cell > span {
+  height: 27px;
+  width: 27px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #dce8d7;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.address-cell {
+  max-width: 170px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.due-text {
+  color: #b47558 !important;
+}

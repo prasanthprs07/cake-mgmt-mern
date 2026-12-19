@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: crumb-ledger
+    runtime: node
+    plan: starter
+    buildCommand: npm ci --prefix frontend && npm ci --prefix backend && npm run build --prefix frontend
+    startCommand: npm start --prefix backend
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.12.0
+      - key: NODE_ENV
+        value: production
+      - key: TRUST_PROXY
+        value: "1"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: MONGODB_URI
+        sync: false

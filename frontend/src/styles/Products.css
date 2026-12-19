@@ -1,0 +1,41 @@
+.product-entry-dialog {
+  width: min(100%, 760px);
+}
+
+.product-entry-dialog .form-grid {
+  padding: 0;
+}
+
+.product-entry-dialog .form-actions {
+  padding: 18px 0 0;
+}
+
+.product-cell {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.product-thumb {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: var(--mint-soft);
+  color: #6d895f;
+}
+.stock-pill {
+  background: #eff5ed;
+  color: #71896c;
+  border: 0;
+  border-radius: 7px;
+  padding: 5px 8px;
+  font-size: 12px;
+}
+.stock-pill.low {
+  background: #f0f6ec;
+  color: #b57a59;
+}
+.stock-pill span {
+  opacity: 0.6;
+}

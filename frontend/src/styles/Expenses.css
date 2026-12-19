@@ -1,0 +1,61 @@
+.expense-entry-dialog {
+  width: min(100%, 700px);
+}
+
+.expense-entry-dialog .form-grid {
+  padding: 0;
+}
+
+.expense-entry-dialog .form-actions {
+  padding: 18px 0 0;
+}
+
+.expense-summary {
+  background: #eaf2e7;
+  border: 1px solid #dce8d7;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 16px 19px;
+}
+.summary-icon {
+  width: 37px;
+  height: 37px;
+  background: white;
+  color: var(--green);
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+}
+.expense-summary > div {
+  flex: 1;
+}
+.expense-summary small,
+.expense-summary b,
+.expense-summary > div > span {
+  display: block;
+}
+.expense-summary small {
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #9a8894;
+  font-weight: 800;
+}
+.expense-summary b {
+  font:
+    900 24px "Lato",
+    serif;
+  margin: 3px 0;
+}
+.expense-summary > div > span {
+  font-size: 11px;
+  color: #9d9196;
+}
+.category-chip {
+  background: #f4f0ed;
+  padding: 5px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+  color: #887d7c;
+}

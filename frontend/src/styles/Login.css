@@ -1,0 +1,112 @@
+.page-heading h1,
+.login-card h1 {
+  font:
+    900 39px/1.2 "Lato",
+    serif;
+  letter-spacing: -0.6px;
+  margin: 0;
+  color: #3d3137;
+}
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #f5faf2;
+}
+.login-card {
+  width: min(380px, calc(100% - 48px));
+  margin: auto;
+}
+.login-card > .brand-mark {
+  margin-bottom: 28px;
+}
+.login-card h1 {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+.login-card h1 span {
+  color: var(--green);
+  font-style: italic;
+}
+.login-card > .muted {
+  font-size: 15px;
+  margin-bottom: 28px;
+}
+.stack-form {
+  display: grid;
+  gap: 15px;
+}
+.stack-form label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #75696f;
+  display: grid;
+  gap: 7px;
+}
+.stack-form input {
+  height: 42px;
+  border: 1px solid #eee5de;
+  border-radius: 8px;
+  padding: 0 12px;
+  outline: 0;
+  background: #fff;
+}
+.stack-form input:focus {
+  border-color: #abc7a1;
+  box-shadow: 0 0 0 3px #789a7012;
+}
+.stack-form .button {
+  margin-top: 5px;
+}
+.login-card .tiny {
+  font-size: 11px;
+  text-align: center;
+  margin-top: 18px;
+}
+.login-art {
+  background: #e9f2e6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #56724e;
+  position: relative;
+  overflow: hidden;
+}
+.login-art:before,
+.login-art:after {
+  content: "";
+  position: absolute;
+  border: 1px solid #bad0b1;
+  border-radius: 50%;
+  width: 450px;
+  height: 450px;
+  opacity: 0.5;
+}
+.login-art:after {
+  width: 580px;
+  height: 580px;
+}
+.login-art > span {
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+.cake-illustration {
+  font-size: 137px;
+  filter: drop-shadow(0 13px 12px #4c6a451e);
+  margin: 15px 0;
+  z-index: 1;
+}
+.login-art h2 {
+  font:
+    900 37px/1.25 "Lato",
+    serif;
+  color: #3f5b39;
+  margin: 0;
+}
+.login-art p {
+  font-size: 13px;
+  color: #748970;
+}
